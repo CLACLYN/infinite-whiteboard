@@ -1,5 +1,7 @@
 # Infinite Whiteboard
 
+**▶ Open it in your browser: https://claclyn.github.io/infinite-whiteboard/** – or download `whiteboard.html` and use it offline.
+
 A free, Miro-style infinite whiteboard for tutoring: maps, diagrams, mind-maps and maths. It is one self-contained HTML file with no install, no build step, no internet and no account. Double-click `whiteboard.html` and it opens in your browser.
 
 ## Features
